@@ -9,6 +9,7 @@ ScavTrap::ScavTrap(void) : ClapTrap()
     std::cout << "ScavTrap " << _name << " constructed" << std::endl;
 }
 
+// We nned to have the ClapTrap in the init list otherwise the default one will be called
 ScavTrap::ScavTrap(std::string const &name) : ClapTrap(name)
 {
     _hitPoints = 100;
@@ -16,7 +17,7 @@ ScavTrap::ScavTrap(std::string const &name) : ClapTrap(name)
     _attackDamage = 20;
     std::cout << "ScavTrap " << _name << " constructed" << std::endl;
 }
-
+// Same here
 ScavTrap::ScavTrap(ScavTrap const &other) : ClapTrap(other)
 {
     std::cout << "ScavTrap " << _name << " copied" << std::endl;

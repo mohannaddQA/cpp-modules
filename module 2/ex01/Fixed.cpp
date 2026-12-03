@@ -71,3 +71,5 @@ std::ostream &operator<<(std::ostream &out, Fixed const &value)
     out << value.toFloat();
     return out;
 }
+
+

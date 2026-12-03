@@ -2,21 +2,29 @@
 #include <iostream>
 
 ClapTrap::ClapTrap(void)
-    : _name(), _hitPoints(10), _energyPoints(10), _attackDamage(0)
 {
+    _name = "";
+    _hitPoints = 10;
+    _energyPoints = 10;
+    _attackDamage = 0;
     std::cout << "ClapTrap " << _name << " constructed" << std::endl;
 }
 
 ClapTrap::ClapTrap(std::string const &name)
-    : _name(name), _hitPoints(10), _energyPoints(10), _attackDamage(0)
 {
+    _name = name;
+    _hitPoints = 10;
+    _energyPoints = 10;
+    _attackDamage = 0;
     std::cout << "ClapTrap " << _name << " constructed" << std::endl;
 }
 
 ClapTrap::ClapTrap(ClapTrap const &other)
-    : _name(other._name), _hitPoints(other._hitPoints),
-      _energyPoints(other._energyPoints), _attackDamage(other._attackDamage)
 {
+    _name = other._name;
+    _hitPoints = other._hitPoints;
+    _energyPoints = other._energyPoints;
+    _attackDamage = other._attackDamage;
     std::cout << "ClapTrap " << _name << " copied" << std::endl;
 }
 
