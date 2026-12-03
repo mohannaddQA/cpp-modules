@@ -15,7 +15,7 @@ public:
     virtual ~WrongAnimal(void);
 
     std::string const &getType(void) const;
-    void makeSound(void) const; // NOT virtual on purpose
+    void makeSound(void) const; // NOT virtual
 };
 
 #endif
